@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login form</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar-home">
+    <ul class="nav-list">
+      <li><a href="index.html">GO BACK</a></li>
+    </ul>
+    <span>
+    <h1  style="color: aqua;">WELCOME!!!</h1>
+    <P style="color: aquamarine;">PLEASE CREATE AN ACCOUNT OR SIGN IN</P>
+  </span>
+  </nav>
+    <form autocomplete="off" class="form">
+        <p class="title">REGISTER</p>
+        <p class="message">signup now and get full access to our app</p>
+        <div class="form-group">
+             <label>
+                <input type="text"  required>
+                <span>Firstname</span>
+             </label>
+             <label>
+                <input type="text"  required>
+                <span>Lastname</span>
+             </label>
+        </div>
+        <label >
+            <input type="text" required>
+            <span>Email</span>
+        </label>
+        <label>
+            <input type="password" id="password" required>
+            <span>Password</span>
+            <span class="icon" id="togglePassword">
+                <i class="far fa-eye-slash"></i>
+            </span>
+        </label>
+        <label>
+            <input type="password" id="passwordComfirm" required>
+            <span>Comfirm password</span>
+            <span class="icon" id="togglePasswordComfirm">
+                <i class="far fa-eye-slash"></i>
+            </span>
+        </label>
+        <button class="submit">Submit</button>
+        <p class="signin">
+            Already have an account ?
+            <a href="#">signin</a>
+        </p> 
+    </form>
+    
+    <footer class="footer">
+      <section class="footer-top">
+        <div class="footer-top__left">
+          <div>
+            <h4>Resource</h4>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact</a>
+          </div>
+          <div>
+            <h4>More</h4>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact</a>
+          </div>
+          <div>
+            <h4>About Vercel</h4>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact</a>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+
+        <div class="footer-top__right">
+          <h4>Subscribe to our newsletter</h4>
+          <p>
+            Stay updated on new releases and features, guides, and case studies.
+          </p>
+          <input type="text" placeholder="Enter your email" />
+          <button>Subscribe</button>
+        </div>
+      </section>
+
+      <section class="footer-bottom">
+        <div>
+          <p>&copy 2025 Vercel, inc.</p>
+        </div>
+        <div class="icon">
+          <p>&#x2600; &#x186;</p>
+          </div>
+      </section>
+
+</body>
+</html>
